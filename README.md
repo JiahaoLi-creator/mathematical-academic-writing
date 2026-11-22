@@ -143,9 +143,9 @@ The skill developed in nine stages.
    private maintenance harness. The public writing runtime is unchanged; public packaging updates
    its signed-source lineage and version documentation, not the writing rules.
 
-The project was developed iteratively with Codex. Model-generated drafts supplied candidate text
-and failure cases; explicit rules, regression oracles, semantic reviews, and human release
-decisions determined what entered the accepted skill.
+The project was developed and released by JiahaoLi. Model-generated drafts were treated only as
+candidate text and failure cases; explicit rules, regression oracles, semantic reviews, and human
+release decisions determined what entered the accepted skill.
 
 The selected corpus is a calibration and audit source, not a redistributed training dataset or a
 representative sample of all academic writing. The recurring model-draft problems came from project
@@ -369,7 +369,7 @@ More reusable prompts are available in [examples/quick-start.md](examples/quick-
    时间戳和覆盖状态分类，属于未公开的维护工具。公开写作 runtime 不变；本次更新公开包的签名来源
    lineage 和版本文档，不宣称新增写作规则或分发私有检查器。
 
-该项目由 Codex 参与迭代：模型生成的稿件提供 candidate text 和失败案例，明确规则、回归
+该项目由 JiahaoLi 开发并发布。模型生成的稿件仅作为 candidate text 和失败案例；明确规则、回归
 oracle（预先锁定的预期结果）、语义审阅和人工 release 决定共同控制哪些修改可以进入正式版本。
 
 这套精选 corpus 用于校准和审计写作规则，不是随公开仓库分发的训练集，也不代表全部学术写作。
