@@ -38,6 +38,7 @@ expected answers, evaluator outputs, or source-derived fixtures.
 
 Public packaging revision r2 repairs the public-only Markdown destination scan for ordinary
 reference definitions. It conservatively checks all matching one-line labels with same/next-line
-destinations, including unused definitions and code examples; see README for syntax limits.
-This is not full CommonMark or HTML rendering, external-URL checking, or an exhaustive secret scan.
+destinations, including unused definitions and code examples. Destinations may be bare or
+angle-delimited. Review nested definitions, multiline labels, raw HTML, and autolinks separately.
+The checker does not render CommonMark, fetch external URLs, or run an exhaustive secret scan.
 The failed r1 artifact and independent raw review remain outside this public distribution.
