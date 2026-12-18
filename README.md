@@ -49,7 +49,18 @@ $mathematical-academic-writing
 请改写“每天多睡一小时能提高考试成绩”，保留估计值和置信区间，避免因果表述。
 ```
 
-[More examples · 更多示例](examples/quick-start.md) · [Changelog · 更新记录](CHANGELOG.md)
+[More examples · 更多示例](examples/quick-start.md)
+
+## Latest update · 最新更新
+
+**[v0.4.5](https://github.com/JiahaoLi-creator/mathematical-academic-writing/releases/tag/v0.4.5) · 2026-11-14**
+
+The release checker now flags Markdown reference links that point to missing local files.
+The mathematical and statistical writing rules are unchanged.
+
+发布工具现在会检查 Markdown 引用式链接指向的本地文件是否存在。数学与统计写作规则保持不变。
+
+[Full changelog · 完整更新记录](CHANGELOG.md)
 
 ---
 
