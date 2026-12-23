@@ -7,8 +7,7 @@ for the precise interpretation of tests, intervals, models, predictions, and cau
 
 ## 1. Scope and evidence anchors
 
-This is a cross-domain core, not a substitute for subject-matter knowledge or a design-specific
-reporting standard. Select the primary theoretical and methodological sources through the
+Select the primary theoretical and methodological sources through the
 [statistical source map](statistical_source_map.md). The following professional and reporting
 anchors have separate, narrower roles:
 
@@ -108,11 +107,8 @@ model depending on how observations were generated.
   splits with the dependence structure.
 - **Coefficient scale:** interpret a coefficient on the model's stated scale and conditioning set.
   An odds ratio is not generally a risk ratio or a probability difference; a hazard ratio is not a
-  ratio of cumulative risks. When the requested interpretation is on a probability or cumulative-risk
-  scale, name the marginal prediction, standardization, survival, or cumulative-incidence calculation
-  needed to estimate it rather than stopping at the scale mismatch. For a single proportional-hazards
-  coefficient, connect a constant-over-time hazard-ratio interpretation to the proportional-hazards
-  assumption; this is separate from estimating a probability-scale contrast.
+  ratio of cumulative risks. For a probability or cumulative-risk question, follow
+  [statistical writing](statistical_writing.md#8-methods-and-results-paragraphs).
 - **Missing data:** report missingness by variable and analysis stage, the analysis population, the
   assumed mechanism, and the handling method. Complete-case or imputed results do not automatically
   represent excluded units. Before a proposed extension that depends on unverifiable missingness or
@@ -170,10 +166,10 @@ when available; retain effect size and uncertainty even when a p-value is report
 ### Review or Verification
 
 Prioritize failures that change the target, independence unit, uncertainty, interpretation, or scope.
-Separate data-quality, design, identification, modeling, computational, and reporting defects. A
-formatting preference is not a substitute for a statistical correction. For a rejected scale or
-population interpretation, state the nearest supported claim and the additional calculation, design
-argument, or evidence needed to answer the original question.
+Separate data-quality, design, identification, modeling, computational, and reporting defects. Put
+statistical corrections ahead of formatting preferences. For a rejected scale or population
+interpretation, apply workflow step 5 in [SKILL.md](../SKILL.md): the nearest supported claim plus the
+one calculation, design argument, or evidence the original question needs.
 
 ## 7. Flag conditions
 

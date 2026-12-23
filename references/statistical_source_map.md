@@ -2,30 +2,22 @@
 
 Use this map to select the smallest authoritative source set for a statistical task. These are the
 user-designated primary academic references for the skill's statistical core. They guide concepts,
-methods, notation, derivations, and examples; they do not replace the actual study protocol, data
-documentation, domain knowledge, or a more specific source supplied for the task.
-
-The original seven local PDFs were inspected for title, authorship, edition, and contents on
-2026-08-28; VanderPlas and Vershynin were inspected on 2026-10-03, and Shumway-Stoffer on
-2026-10-05. *Convex Optimization* also
-belongs to the frozen 27-source writing corpus. The other original six books are methodological
-reference inputs, and the three additions have a separate sampled close-reading record. The PDFs
-remain local reference inputs; the skill carries bibliography, locators, and original guidance.
+methods, notation, derivations, and examples.
 
 ## Source roles
 
 | Source | Verified edition | Load for | Boundary |
 | --- | --- | --- | --- |
-| Gareth James, Daniela Witten, Trevor Hastie, and Robert Tibshirani, *An Introduction to Statistical Learning: with Applications in R* | Second edition, first printing 2021 | Beginner-facing applied statistical learning; regression, classification, resampling, regularization, nonlinear methods, trees, SVMs, deep learning, survival analysis, unsupervised learning, and multiple testing | Prefer it for accessible method intuition and applied workflow. It is not a general authority for causal identification, complex surveys, or every dependence structure. |
+| Gareth James, Daniela Witten, Trevor Hastie, and Robert Tibshirani, *An Introduction to Statistical Learning: with Applications in R* | Second edition, first printing 2021 | Beginner-facing applied statistical learning; regression, classification, resampling, regularization, nonlinear methods, trees, SVMs, deep learning, survival analysis, unsupervised learning, and multiple testing | Prefer it for accessible method intuition and applied workflow. Pair it with a design-specific source for causal identification, complex surveys, or dependent data. |
 | Trevor Hastie, Robert Tibshirani, and Jerome Friedman, *The Elements of Statistical Learning: Data Mining, Inference, and Prediction* | Second edition | Advanced statistical learning; model assessment and selection, regularization, flexible supervised and unsupervised methods, ensembles, graphical and high-dimensional methods | Use for deeper learning-method structure. Keep prediction, explanation, and causation distinct. |
 | Peter D. Hoff, *A First Course in Bayesian Statistical Methods* | 2009 | Bayesian models, priors, posterior and predictive inference, Monte Carlo and MCMC, model checking, hierarchical models, regression, mixed models, and latent-variable methods | State the likelihood, prior, posterior target, computation, and sensitivity. Do not import frequentist calibration without separate support. |
 | A. H. Welsh, *Aspects of Statistical Inference* | 1996 | General inferential core: statistical models, likelihood, Bayesian and frequentist inference, large-sample approximation, robust inference, randomization, resampling, finite populations, and principles of inference | Use as the main conceptual bridge between data, model, target, procedure, approximation, and robustness. Supplement it when a modern or domain-specific method lies outside its scope. |
 | Frank R. Hampel, Elvezio M. Ronchetti, Peter J. Rousseeuw, and Werner A. Stahel, *Robust Statistics: The Approach Based on Influence Functions* | 1986 | Influence functions, breakdown, local and global robustness, robust estimation, testing, covariance, and regression | Name the robustness notion, model neighborhood or departure, target, tuning, and performance criterion. Do not treat outlier deletion or robust standard errors as universal robustness. |
-| Jean Jacod and Philip Protter, *Discretization of Processes* | 2012 | Discretized stochastic processes, semimartingale functionals, LLNs, CLTs, stable convergence, random weights, irregular sampling, and microstructure noise | Load only when a statistical claim depends on high-frequency or stochastic-process discretization. It is not a default source for ordinary independent-data analysis. |
+| Jean Jacod and Philip Protter, *Discretization of Processes* | 2012 | Discretized stochastic processes, semimartingale functionals, LLNs, CLTs, stable convergence, random weights, irregular sampling, and microstructure noise | Load only when a statistical claim depends on high-frequency or stochastic-process discretization. |
 | Stephen Boyd and Lieven Vandenberghe, *Convex Optimization* | 2004; seventh printing with corrections, 2009 | Convex formulation, duality, KKT and optimality conditions, sensitivity, fitting, estimation, experiment design, and numerical algorithms | Use to verify the optimization problem and solution properties. Convexity does not establish that the statistical target, design, or model is appropriate. |
 | Jake VanderPlas, *Python Data Science Handbook: Essential Tools for Working with Data* | First edition, December 2016; copyright 2017 | Computational explanation and reproducible examples with IPython/Jupyter, NumPy, pandas, Matplotlib, and scikit-learn; array shapes, index alignment, missing values, joins, visualization, and model validation | Explain transformations in terms of units, labels, and shapes; account for join multiplicity and missing-data choices. Use current package documentation and execution for API details: the inspected edition includes historical APIs and dtype behavior. Statistical validity still follows the design and inferential source. |
 | Roman Vershynin, *High-Dimensional Probability: An Introduction with Applications in Data Science* | Second-edition pre-publication version dated July 22, 2026 | Nonasymptotic concentration, subgaussian/subexponential tails, random vectors and matrices, covariance estimation, covering, empirical processes, and statistical-learning theory | State the exact tail and dependence assumptions, centering or normalization, norm, dimension, sample size, and probability or expectation target. Preserve the dependencies of unspecified constants; an order bound does not supply a numerical guarantee. Verify theorem numbering against this pre-publication version. |
-| Robert H. Shumway and David S. Stoffer, *Time Series Analysis and Its Applications: With R Examples* | Fourth edition, 2017; publisher DOI 10.1007/978-3-319-52452-8 | General time-series methodology: dependence, stationarity, ARIMA, forecasting, frequency-domain analysis, and state-space estimation; accessible explanations and R examples | Keep white noise distinct from independence, weak from strict stationarity, linear prediction from conditional expectation, and filtering from smoothing. Use the [time-series reference](time_series_writing.md) for claim-specific boundaries; verify historical R APIs separately. This is not limited to a particular course or financial series. |
+| Robert H. Shumway and David S. Stoffer, *Time Series Analysis and Its Applications: With R Examples* | Fourth edition, 2017; publisher DOI 10.1007/978-3-319-52452-8 | General time-series methodology: dependence, stationarity, ARIMA, forecasting, frequency-domain analysis, and state-space estimation; accessible explanations and R examples | Keep white noise distinct from independence, weak from strict stationarity, linear prediction from conditional expectation, and filtering from smoothing. Use the [time-series reference](time_series_writing.md) for claim-specific boundaries; verify historical R APIs separately. |
 
 ## Routing order
 
@@ -65,12 +57,8 @@ printed page numbers refer to the page labels inside the book.
 
 Shumway-Stoffer's title and edition are visible on local PDF pp. 1-2; the publication year and
 DOI are verified against the [publisher's fourth-edition record](https://link.springer.com/book/10.1007/978-3-319-52452-8).
-Use the local file-page locators above: its pagination is not assumed identical to other editions
-or the publisher's digital layout. The supplement samples 35 pages of this book, not its full text.
-
-These anchors extend qualitative source coverage. The published corpus rates and thresholds remain
-bound to the original 27-source measurement. Recomputing those rates requires a separately reviewed
-sample and recalibration.
+Use the local file-page locators above; other editions and the publisher's digital layout may
+paginate differently.
 
 ## Source conflicts and gaps
 

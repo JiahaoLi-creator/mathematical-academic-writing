@@ -2,6 +2,12 @@
 
 Select a version for details. · 点击版本号查看原始更新记录。
 
+## [v0.4.6](https://github.com/JiahaoLi-creator/mathematical-academic-writing/releases/tag/v0.4.6) · 2026-12-23
+
+Corrections to an overclaim now use one caveat, placed beside the claim it limits. Caveats about claims that were removed go in the revision note, not the text. Reports state facts about the study instead of listing what the supplied material left out. The default Codex prompt now names the skill, and the release checker reports malformed provenance entries as errors.
+
+修正过度结论时，只在相应结论旁保留一句限定说明。针对已删除结论的说明写入修改说明，不放进正文。报告直接陈述研究事实，不再罗列所给材料缺少的内容。Codex 默认提示词现在会指明本技能；发布工具遇到格式错误的来源记录时会报告错误。
+
 ## [v0.4.5](https://github.com/JiahaoLi-creator/mathematical-academic-writing/blob/v0.4.5/CHANGELOG.md) · 2026-11-14
 
 The release checker now flags Markdown reference links that point to missing local files. The release notes correct the number of checks performed. The writing rules are unchanged.

@@ -53,12 +53,12 @@ $mathematical-academic-writing
 
 ## Latest update · 最新更新
 
-**[v0.4.5](https://github.com/JiahaoLi-creator/mathematical-academic-writing/releases/tag/v0.4.5) · 2026-11-14**
+**[v0.4.6](https://github.com/JiahaoLi-creator/mathematical-academic-writing/releases/tag/v0.4.6) · 2026-12-23**
 
-The release checker now flags Markdown reference links that point to missing local files.
-The mathematical and statistical writing rules are unchanged.
+Corrections to an overclaim now use one caveat, placed beside the claim it limits.
+Caveats about claims that were removed go in the revision note, not the text.
 
-发布工具现在会检查 Markdown 引用式链接指向的本地文件是否存在。数学与统计写作规则保持不变。
+修正过度结论时，只在相应结论旁保留一句限定说明。针对已删除结论的说明写入修改说明，不放进正文。
 
 [Full changelog · 完整更新记录](CHANGELOG.md)
 

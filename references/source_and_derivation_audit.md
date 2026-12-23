@@ -46,8 +46,10 @@ Missing identification, calibration, source support, or execution evidence makes
 conclusion `unsupported`; absence of support is not a counterexample. A warrant or implication is
 `incorrect` only when a governing source, derivation, calculation, or counterexample decisively
 contradicts that claim unit. If the output format permits only one verdict, state the exact claim unit
-to which it applies. Do not use a refuted warrant to label an unestablished conclusion false, and do
-not use uncertainty about a conclusion to protect a refuted universal implication.
+to which it applies, and only that unit; give a unit the verdict leaves open its own note, with its
+status or missing evidence, rather than a disclaimer inside the target. Do not use a refuted warrant
+to label an unestablished conclusion false, and do not use uncertainty about a conclusion to protect
+a refuted universal implication.
 
 For example, an observational coefficient without causal identification leaves the causal effect
 unsupported; a supplied confounding counterexample can instead make a universal adjustment-implies-

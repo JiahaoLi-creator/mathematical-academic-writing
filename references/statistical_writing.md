@@ -86,11 +86,9 @@ evaluation protocol.
 - An interval compatible with zero is not proof of no effect; its width may instead show limited
   precision.
 - When an interval bears on equality, equivalence, non-inferiority, or practical importance,
-  interpret its range as effect values compatible with the data and analysis assumptions, or state
-  that its width leaves the question unresolved. Repeating the endpoints alone is incomplete.
-- Translate the interval into the directions, magnitudes, or precision relevant to the claim. A
-  complete correction says both what the interval leaves compatible and why that range does or does
-  not answer the scientific question; listing endpoints beside a disclaimer is not an interpretation.
+  translate its range into the directions, magnitudes, or precision compatible with the data and
+  analysis assumptions, and say whether that range answers the scientific question or leaves it
+  unresolved.
 
 Report effect estimates and uncertainty together when both are available. Do not let a thresholded
 p-value replace the magnitude, direction, units, or precision of the result.
@@ -101,11 +99,10 @@ p-value replace the magnitude, direction, units, or precision of the result.
 - Consistency, asymptotic normality, efficiency, and limiting coverage require their stated regime and
   regularity conditions. They do not imply exact behavior at a particular finite sample size.
 - When an interval or test is justified only by an asymptotic theorem, identify that reported
-  interval or test as an asymptotic approximation under the theorem's conditions. Naming asymptotic
-  normality elsewhere does not by itself calibrate the finite-sample statement.
-- Correct a finite-sample overclaim in both directions: state positively that the reported procedure
-  is an asymptotic approximation under the named conditions, and state separately that exact
-  finite-sample calibration at the observed sample size has not been established.
+  interval or test itself as an asymptotic approximation under the theorem's conditions; naming
+  asymptotic normality elsewhere does not calibrate it. Because its nominal level invites an exact
+  reading, add one boundary: exact calibration at the observed sample size would need an exact
+  finite-sample distribution or coverage calculation.
 - State whether a variance is model-based, sandwich/robust, bootstrap, posterior, predictive, or
   Monte Carlo. These quantify different sources of uncertainty.
 - A bootstrap approximates a sampling distribution under its resampling assumptions; it does not

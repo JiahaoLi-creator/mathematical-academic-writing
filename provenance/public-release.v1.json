@@ -1,17 +1,17 @@
 {
   "core": {
     "aggregate_algorithm": "sha256-path-nul-bytes-nul-v1",
-    "aggregate_sha256": "c3572a0d381bf1e37e92c471073acc6a9d62061ab09cd38d34738000c351f12a",
+    "aggregate_sha256": "c02b3eb9251ab0e14a5f3de1948b7ffaac44f7251df69a5af088b94477371cd7",
     "files": [
       {
         "path": "SKILL.md",
-        "sha256": "6245c3a1adafd4969125d044f183b046ca2f339037005619252fb72ea7ae9a14",
-        "size": 18426
+        "sha256": "25657a72e3b4ad499a3a1c61862ab2c5adf1450d2bf861c63bdacd6790191695",
+        "size": 19336
       },
       {
         "path": "agents/openai.yaml",
-        "sha256": "4a44e6d0688336c762bccebd26097909038e983bbcc0d4906726d16ee23da62f",
-        "size": 448
+        "sha256": "13c28d488b537235309d8bf4362e55da986ec6de48924fd1df617e16910123f2",
+        "size": 480
       },
       {
         "path": "references/genre_profiles.md",
@@ -25,38 +25,38 @@
       },
       {
         "path": "references/mathematical_integrity.md",
-        "sha256": "37d109d0ce410e299c45c5246c529e653f9e1d0dc9da94723d86058f3bdc3393",
-        "size": 10871
+        "sha256": "b499a4a4bea88590f2a406e143e3f2f664857cc71845d94dda60781b623ea325",
+        "size": 10995
       },
       {
         "path": "references/statistical_source_map.md",
-        "sha256": "d25cfbcab6a854d5603030f0a5e61dd83978d5a27e42961712e4a301cc839aef",
-        "size": 12160
+        "sha256": "3320390d204b614c64ffda80a0715f3e7379b89f10f902c2f00cb037ca144da9",
+        "size": 11071
       },
       {
         "path": "references/statistical_analysis_workflows.md",
-        "sha256": "c41e0d802598cf03b264aa74199207e31c10c792044803850f6032c601f772ed",
-        "size": 14444
+        "sha256": "8acdf641541ce4378f6e6efe3f456b910aa3073a970f308ce204df41fd47d7ab",
+        "size": 14024
       },
       {
         "path": "references/statistical_writing.md",
-        "sha256": "694e891cebda697b69e8fcc3bc3132a0f4d5341aef367ef74d33071b58b68781",
-        "size": 13951
+        "sha256": "38c940e07fc084c9cb745f610758cf641c52d1aa27e7545fa89d8c7346cf469f",
+        "size": 13555
       },
       {
         "path": "references/time_series_writing.md",
-        "sha256": "24ece13c704f37f0e2bf4095c51b771e983b1503f23a9b515be77ab8d90fe18b",
-        "size": 6044
+        "sha256": "62260a20dbe2c2274e6ba690dd135682e2a96c8b1a45e102d7616ebc246b1451",
+        "size": 5989
       },
       {
         "path": "references/source_and_derivation_audit.md",
-        "sha256": "7a7bc0db923c0cf352276b8045729ed5b272de4fad66161ae4b4230eb56dafd3",
-        "size": 7790
+        "sha256": "81fc5afa9d61ada06206da4302d4c8e3fd34e84986f928a5538e9abd6255ce64",
+        "size": 7941
       },
       {
         "path": "references/anti_defensive_audit.md",
-        "sha256": "caac238b4c8eec7c4642fd0256d419301257eeaddc0af5eae5d0dc38332b2477",
-        "size": 6843
+        "sha256": "dd9666eef6c1379ec4bb7ddecb0a87c24a47f0e12bd175a39e32e566ac9c09dc",
+        "size": 8759
       },
       {
         "path": "references/artifact_verification.md",
@@ -70,8 +70,8 @@
       },
       {
         "path": "references/corpus_manifest.md",
-        "sha256": "f654abcf101205a5e8338140b62f1843e8dc23a7c12863b093d1cadee1c7bbdf",
-        "size": 12672
+        "sha256": "353929d160ba6ec6a5528bb2aefabeaa37dd6e3fbd0060c26dce99ee105594e4",
+        "size": 12858
       },
       {
         "path": "project_profiles/math3015.md",
@@ -80,8 +80,8 @@
       },
       {
         "path": "project_profiles/advanced_mathematical_statistics.md",
-        "sha256": "5d81ab2785083c328cb1282e299fe405218ee9fce21e13ceb3c26267fc44ec3c",
-        "size": 6773
+        "sha256": "f9f8a61d2d7cd930d2f01ea9361e81052e52df103f75fd11050fae094da6fd4c",
+        "size": 6702
       },
       {
         "path": "project_profiles/quantitative_finance.md",
@@ -93,7 +93,7 @@
   "distribution": {
     "name": "mathematical-academic-writing",
     "scope": "public_runtime",
-    "version": "0.4.5"
+    "version": "0.4.6"
   },
   "excluded_material": [
     "source_pdfs",
@@ -107,15 +107,15 @@
     "signed_private_release_metadata"
   ],
   "private_validation_lineage": {
-    "behavioral_harness_sha256": "553ac3a1a3d85d578d3dafd7639d1d1c51e86b5ebe132a16ce3a52f362167109",
-    "candidate_id": "candidate-593e5f3b81f1cdce",
+    "behavioral_harness_sha256": "e9d428fa222482d9d9711d1de5cd7d0933ef5f11375e9352dcfa816ca0d53805",
+    "candidate_id": "candidate-e235dcc9f11ada19",
     "candidate_identity_algorithm": "sha256-skill-behavioral-governance-nul-v2",
-    "manifest_sha256": "0ae93d3e47a05d9de9dec948168a46716df97a2d44aa55ca6554f9e7a916fe06",
-    "manifest_signature_sha256": "edcbdffdf70e6d64974360632bb40e11c06bc66b8a3329699bbac0c2d7a983bc",
+    "manifest_sha256": "afecc346d7f21f9d6f79a8e3e471bae71a4cd1ec603b113959c25e5bb62fab34",
+    "manifest_signature_sha256": "1914d1b5b182c76f57407bef1003b7d65dda984f82badfb46e4088dc4b6b8eeb",
     "note": "Lineage anchors only; private evidence, signatures, and trust configuration are not reproduced in this public repository.",
-    "payload_sha256": "aeb41fc16c74b282228dcbf3fc59ee62412380b5843c6da7a253d89e8a8593cc",
-    "release_governance_sha256": "1ce8f47a925f4898c698ad2cd4f607754431e1e80cf13af784ccd12c330dcfb3",
-    "runtime_skill_sha256": "0a2576bf66344ba7bff07b140a559dacbb398980c7111a9a060fc24f0d3b5b13",
+    "payload_sha256": "6969d157b9ede27af7b8d1545057826dc6513ffc2e69bd5763fa17e5c20eb5c2",
+    "release_governance_sha256": "8df88258c03ab9dd413c7530f9d072ee34e3a941647a808a739d6f15fce15c9a",
+    "runtime_skill_sha256": "4e266278c108d3d14f1b38daec4eb96610decafc2ed439cc61125ea81e6f245a",
     "status": "verified_signed_private_release"
   },
   "public_sanitization": {
@@ -124,10 +124,10 @@
         "operation": "remove_local_relative_links",
         "path": "references/statistical_source_map.md",
         "preserved": "bibliographic_text_and_routing_rules",
-        "private_sha256": "2f93fa560107d4af2e70c15cf24f97a30ee6f7bee2272767600692fbd5219109",
-        "private_size": 12391,
-        "public_sha256": "d25cfbcab6a854d5603030f0a5e61dd83978d5a27e42961712e4a301cc839aef",
-        "public_size": 12160,
+        "private_sha256": "3fdbfc3b832f0f046865441adcdc47298a34e80ce8c3918635f63c4a2e3d02b6",
+        "private_size": 11302,
+        "public_sha256": "3320390d204b614c64ffda80a0715f3e7379b89f10f902c2f00cb037ca144da9",
+        "public_size": 11071,
         "removed_link_count": 3
       }
     ],

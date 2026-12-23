@@ -2,8 +2,7 @@
 
 Use this reference when the time structure changes the mathematical object, inferential target,
 or available information. It supplements [statistical writing](statistical_writing.md) and
-[analysis workflows](statistical_analysis_workflows.md); it is not a checklist to append to every
-analysis. Select only the distinctions needed for the task.
+[analysis workflows](statistical_analysis_workflows.md); select only the distinctions the claim needs.
 
 The methodological anchor is Robert H. Shumway and David S. Stoffer, *Time Series Analysis and
 Its Applications: With R Examples*, fourth edition, Springer, 2017. Use the governing task's

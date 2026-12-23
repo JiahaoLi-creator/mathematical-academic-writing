@@ -1,9 +1,8 @@
 # Advanced Mathematical Statistics Course-Notes Profile
 
-This is an optional project extension, not the skill's general statistical-analysis core. Apply it
-only to the ANU Advanced Mathematical Statistics / Statistical Learning workflow that turns Canvas
-recordings, handwritten board states, course handouts, READINGS, and textbooks into Chinese
-textbook-style study notes. For ordinary data analysis, use
+Apply this optional profile only to the ANU Advanced Mathematical Statistics / Statistical Learning
+workflow that turns Canvas recordings, handwritten board states, course handouts, READINGS, and
+textbooks into Chinese textbook-style study notes. For ordinary data analysis, use
 [general statistical analysis workflows](../references/statistical_analysis_workflows.md).
 
 ## Source hierarchy and roles

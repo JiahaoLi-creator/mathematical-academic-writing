@@ -7,10 +7,11 @@ Defensive writing organizes prose around hypothetical objections instead of the 
 For a sentence that contains a caveat, hedge, contrast, clarification, or negation:
 
 1. Identify the claim or object it modifies.
-2. Decide whether it changes validity, scope, evidence, logic, or necessary reader guidance.
-3. Retain mathematically necessary content beside the affected claim.
-4. Express a valid scope condition positively when possible.
-5. Delete material whose only function is to anticipate an unspecified objection.
+2. Check that the text still states that claim or reports a quantity readers ordinarily take as it. A qualification of a claim the revision removed answers a hypothetical reader; record it in the decision note or rationale. This includes a denial of, or requirement for, a removed claim about a whole class, since a result measured on particular cases reports on those cases.
+3. Decide whether it changes validity, scope, evidence, logic, or necessary reader guidance.
+4. Retain mathematically necessary content once, beside the affected claim.
+5. Express a valid scope condition positively when possible.
+6. Delete material whose only function is to anticipate an unspecified objection.
 
 When positive reframing requires a purpose, object, encoding, observed pattern, or scope absent from the source, choose `Flag` and request the missing context.
 
@@ -21,12 +22,15 @@ When positive reframing requires a purpose, object, encoding, observed pattern, 
 | Mathematical assumption | Keep beside the theorem, formula, or construction. |
 | Essential negation | Keep its exact logical force. |
 | Failed converse or counterexample | Keep as a mathematical result. |
-| Evidence-based qualification | State the evidence type and uncertainty source precisely. |
+| Evidence-based qualification | State the evidence type and uncertainty source precisely, once. |
 | Method or data limitation | State its source, direction, and effect once. |
 | Useful conceptual contrast | Keep when the contrast advances the argument. |
 | Positive scope available | Rewrite around the object or admissible class. |
 | Redundant clarification | Merge or delete. |
 | Hypothetical-reader disclaimer | Delete or replace with the delayed mathematical content. |
+| Boundary on a removed claim, as a denial or a requirement | Record it in the decision note or rationale. |
+| Stacked boundary: a denial, an absence statement, and a requirement for one point | Keep one sentence that names the missing estimate, assumption, or calculation. |
+| Provenance of the supplied materials in reader-facing prose | Restate it as a study fact, or move it to the note. |
 | Adjacent formal restatement | Keep when it translates the object the reader has just met. |
 | Recapitulated conclusion | Delete; replace with the theorem, equation, or figure number. |
 | Advance summary of a later section | Delete unless it fixes notation the reader needs now. |
@@ -50,6 +54,27 @@ Defensive:
 Mathematically scoped:
 
 > The theorem applies to predictable square-integrable integrands.
+
+## Correcting an overclaim
+
+Lead with the nearest supported reading. Add one boundary only where the corrected text still
+invites the stronger claim.
+
+Stacked:
+
+> The adjusted odds ratio is 1.4. This does not establish a 1.4-fold risk. No marginal risks were estimated. A risk-scale contrast requires standardized marginal risks.
+
+One boundary:
+
+> Conditional on the included covariates, exposure is associated with 1.4 times the odds of the outcome; a risk ratio would require marginal risks standardized from the fitted model.
+
+Denial of a removed claim:
+
+> The trapezoid-rule error falls from 3.2e-4 at 50 nodes to 8.1e-5 at 100 nodes. These values do not establish second-order convergence for every integrand.
+
+Supported reading, with the removed claim recorded in the decision note:
+
+> The trapezoid-rule error falls from 3.2e-4 at 50 nodes to 8.1e-5 at 100 nodes, about a factor of four as the node count doubles, consistent with second-order decay for this integrand.
 
 ## Figure and simulation language
 
@@ -120,7 +145,9 @@ Treat these as review signals rather than automatic violations:
 - `it is important to note`, `it is worth noting`, `it should be emphasised`;
 - `should not be interpreted as`;
 - `to be clear`;
-- repeated `not X but Y` constructions.
+- repeated `not X but Y` constructions;
+- `does not establish` or `without establishing` beside a claim the text no longer makes;
+- `was not supplied` or `is not available` in reader-facing prose.
 
 Each signal still receives the functional test above.
 

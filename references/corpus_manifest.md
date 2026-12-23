@@ -16,7 +16,9 @@ The [statistical source map](statistical_source_map.md) adds task-specific metho
 and the v0.4.3 close-reading supplement. Its ten books overlap the thirteen measured textbooks
 at *Convex Optimization*, giving twenty-two distinct reference books across these two sets.
 Representative titles listed below describe the wider local library; exact measured membership
-is recorded in `corpus/selection.v1.json`.
+is recorded in `corpus/selection.v1.json`. The original seven source-map PDFs were inspected for
+title, authorship, edition, and contents on 2026-08-28; the six outside the measured corpus remain
+methodological reference inputs.
 
 ## v0.4.3 close-reading supplement
 

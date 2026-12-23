@@ -194,5 +194,6 @@ Before returning a revision, answer:
 9. Is any claim stated in more than one site?
 10. Did the population, design, estimand, estimator, conditioning set, or uncertainty statement change?
 11. Did an association, prediction, interval, test, or robustness result acquire a stronger interpretation than its design and evidence support?
+12. Does any reader-facing sentence qualify a claim the text no longer makes, or restate one boundary in several sentences?
 
 Resolve or explicitly flag every discrepancy before release.

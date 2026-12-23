@@ -81,8 +81,9 @@ In a stylistic revision, preserve the source claim and flag a suspected error se
 2. Lock notation, terminology, assumptions, and claim scope in the working register.
 3. Map the dependency chain. For mathematics use object -> assumptions -> claim -> support -> scope. For statistics use question -> provenance, units, and design -> estimand or prediction target -> method -> uncertainty -> diagnostics and sensitivity -> interpretation -> scope.
 4. Draft or revise within that edit extent so each paragraph has one governing function; an assertion, its justification, and its immediate consequence may remain together.
-5. Match verbs to the type and strength of evidence. When correcting an overclaim, state the nearest
-   supported positive interpretation as well as the boundary; a denial alone is incomplete.
+5. Match verbs to the type and strength of evidence. Correct an overclaim with the nearest supported
+   positive interpretation plus one boundary sentence naming what the stronger claim would need; the
+   audit in step 7 decides whether that boundary belongs in the prose or the decision note.
 6. Site each claim once and make later mentions references rather than re-arguments.
 7. Run the anti-defensive functional audit.
 8. Compare the result with the register and the mathematical-integrity checklist.
@@ -128,11 +129,11 @@ Use the evidence ladder in [mathematical integrity](references/mathematical_inte
 
 For each potentially defensive sentence, ask:
 
-1. Does it determine truth, scope, evidence, logic, or necessary reader guidance?
-2. If yes, retain it as a precise condition, relation, contrast, or limitation.
-3. If no, replace it with the mathematical content it delays or delete it.
+1. Does it determine truth, scope, evidence, logic, or necessary reader guidance? If no, replace it with the mathematical content it delays or delete it.
+2. Does the text still state the claim it qualifies, or report a quantity readers ordinarily take as that claim—a nominal level, a non-significant p-value, an odds ratio read as a risk ratio? If no, the sentence answers a hypothetical reader: move it to the decision note or rationale. This includes a denial of, or requirement for, a removed claim about a whole class: a result measured on particular cases reports on those cases.
+3. If both hold, retain it once, beside that claim, as a precise condition, relation, contrast, or limitation.
 
-Place each necessary limitation beside the claim it qualifies and state it once. Retain negation when it belongs to a definition, theorem, counterexample, failed converse, logical distinction, admissibility condition, or model boundary.
+Give one boundary per claim: a single sentence naming the missing estimate, assumption, or calculation, not a separate denial, absence list, and requirement. In reader-facing prose, state study facts rather than the provenance of the supplied materials—`Exposure was observational`, not `no identification assumptions were supplied`. Retain negation when it belongs to a definition, theorem, counterexample, failed converse, logical distinction, admissibility condition, or model boundary.
 
 ## Mathematical-integrity gate
 
@@ -164,8 +165,7 @@ For an explicit line-by-line audit, return the passage, function, material risk,
 Choose the action within the authorized edit extent; its label grants no broader rewrite. For a request limited to a repeated ending, edit that ending and retain the preceding definitions and proof. Supplied context supports facts; it does not authorize inserting them into untouched text. Flag a necessary repair outside that extent separately and request broader authority. A paragraph-level revision may reorganize definitions and proof while preserving the register.
 
 - `Rewrite` preserves or source-authorizes the claim while changing framing or evidence language.
-- A statistical `Rewrite` must identify the supported scale or approximation and, when material, the
-  unresolved assumption, estimate, or calculation; merely negating the source claim is incomplete.
+- A statistical `Rewrite` applies workflow step 5: it names the supported scale or approximation and, when material, the one unresolved assumption, estimate, or calculation.
 - If only an asymptotic theorem supports a reported finite-sample interval or test, name that
   procedure itself as an asymptotic approximation; estimator asymptotic normality alone is insufficient.
 - State material source-supplied totals explicitly in reader-facing prose when they affect design or
@@ -200,7 +200,7 @@ Fix the verdict target before assigning its status. If a sentence combines an ob
 with a warrant or implication, assess them as separate claim units. Missing identification,
 calibration, source, or execution makes the affected conclusion `unsupported`; use `incorrect` only
 when decisive evidence contradicts the target claim or inference. If one verdict is required, name
-the claim unit it classifies and do not transfer a verdict from one unit to another.
+the claim unit it classifies and do not transfer a verdict from one unit to another. State only that unit in the target; report each other unit once, outside it, with its own status or missing evidence.
 
 For `unsupported` or `ambiguous`, name the missing source, check, or correction authority needed to resolve the claim. When correction is authorized, give the smallest evidence-preserving repair; for artifact defects, repair the artifact mechanism without changing valid mathematics.
 

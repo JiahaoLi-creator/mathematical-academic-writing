@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify public-safe v0.4.5, public packaging r2; no renderer-conformance claim."""
+"""Verify public-safe v0.4.6, public packaging r1; no renderer-conformance claim."""
 
 from __future__ import annotations
 
@@ -36,7 +36,7 @@ EXPECTED_CORE_PATHS = ('SKILL.md',
  'project_profiles/math3015.md',
  'project_profiles/advanced_mathematical_statistics.md',
  'project_profiles/quantitative_finance.md')
-EXPECTED_CORE_SHA256 = 'c3572a0d381bf1e37e92c471073acc6a9d62061ab09cd38d34738000c351f12a'
+EXPECTED_CORE_SHA256 = 'c02b3eb9251ab0e14a5f3de1948b7ffaac44f7251df69a5af088b94477371cd7'
 EXPECTED_EXCLUDED_MATERIAL = [
     "source_pdfs",
     "extracted_or_normalized_corpus_text",
@@ -48,24 +48,24 @@ EXPECTED_EXCLUDED_MATERIAL = [
     "signing_keys_and_trust_configuration",
     "signed_private_release_metadata",
 ]
-EXPECTED_PRIVATE_LINEAGE = {'behavioral_harness_sha256': '553ac3a1a3d85d578d3dafd7639d1d1c51e86b5ebe132a16ce3a52f362167109',
- 'candidate_id': 'candidate-593e5f3b81f1cdce',
+EXPECTED_PRIVATE_LINEAGE = {'behavioral_harness_sha256': 'e9d428fa222482d9d9711d1de5cd7d0933ef5f11375e9352dcfa816ca0d53805',
+ 'candidate_id': 'candidate-e235dcc9f11ada19',
  'candidate_identity_algorithm': 'sha256-skill-behavioral-governance-nul-v2',
- 'manifest_sha256': '0ae93d3e47a05d9de9dec948168a46716df97a2d44aa55ca6554f9e7a916fe06',
- 'manifest_signature_sha256': 'edcbdffdf70e6d64974360632bb40e11c06bc66b8a3329699bbac0c2d7a983bc',
+ 'manifest_sha256': 'afecc346d7f21f9d6f79a8e3e471bae71a4cd1ec603b113959c25e5bb62fab34',
+ 'manifest_signature_sha256': '1914d1b5b182c76f57407bef1003b7d65dda984f82badfb46e4088dc4b6b8eeb',
  'note': 'Lineage anchors only; private evidence, signatures, and trust configuration are not '
          'reproduced in this public repository.',
- 'payload_sha256': 'aeb41fc16c74b282228dcbf3fc59ee62412380b5843c6da7a253d89e8a8593cc',
- 'release_governance_sha256': '1ce8f47a925f4898c698ad2cd4f607754431e1e80cf13af784ccd12c330dcfb3',
- 'runtime_skill_sha256': '0a2576bf66344ba7bff07b140a559dacbb398980c7111a9a060fc24f0d3b5b13',
+ 'payload_sha256': '6969d157b9ede27af7b8d1545057826dc6513ffc2e69bd5763fa17e5c20eb5c2',
+ 'release_governance_sha256': '8df88258c03ab9dd413c7530f9d072ee34e3a941647a808a739d6f15fce15c9a',
+ 'runtime_skill_sha256': '4e266278c108d3d14f1b38daec4eb96610decafc2ed439cc61125ea81e6f245a',
  'status': 'verified_signed_private_release'}
 EXPECTED_PUBLIC_SANITIZATION = {'changes': [{'operation': 'remove_local_relative_links',
               'path': 'references/statistical_source_map.md',
               'preserved': 'bibliographic_text_and_routing_rules',
-              'private_sha256': '2f93fa560107d4af2e70c15cf24f97a30ee6f7bee2272767600692fbd5219109',
-              'private_size': 12391,
-              'public_sha256': 'd25cfbcab6a854d5603030f0a5e61dd83978d5a27e42961712e4a301cc839aef',
-              'public_size': 12160,
+              'private_sha256': '3fdbfc3b832f0f046865441adcdc47298a34e80ce8c3918635f63c4a2e3d02b6',
+              'private_size': 11302,
+              'public_sha256': '3320390d204b614c64ffda80a0715f3e7379b89f10f902c2f00cb037ca144da9',
+              'public_size': 11071,
               'removed_link_count': 3}],
  'policy': 'narrow-public-path-sanitization-v1'}
 EXPECTED_PUBLIC_FILES = {'.gitattributes',
@@ -181,7 +181,7 @@ def load_provenance() -> dict[str, Any]:
     if distribution != {
         "name": "mathematical-academic-writing",
         "scope": "public_runtime",
-        "version": "0.4.5",
+        "version": "0.4.6",
     }:
         raise ValidationError("unexpected distribution identity")
     if value["excluded_material"] != EXPECTED_EXCLUDED_MATERIAL:
@@ -234,6 +234,9 @@ def verify_core(provenance: dict[str, Any], files: dict[str, Path]) -> str:
         raise ValidationError("unexpected core aggregate algorithm")
     if not isinstance(core["files"], list):
         raise ValidationError("provenance core files must be a list")
+    for index, entry in enumerate(core["files"]):
+        if not isinstance(entry, dict):
+            raise ValidationError(f"core.files[{index}] must be an object")
     manifest_paths = tuple(entry.get("path") for entry in core["files"])
     if manifest_paths != EXPECTED_CORE_PATHS:
         raise ValidationError("provenance core path order is invalid")
@@ -264,7 +267,7 @@ def verify_core(provenance: dict[str, Any], files: dict[str, Path]) -> str:
     if not isinstance(expected, str) or HEX64.fullmatch(expected) is None:
         raise ValidationError("invalid aggregate SHA-256")
     if expected != EXPECTED_CORE_SHA256:
-        raise ValidationError("provenance does not bind the accepted public-safe v0.4.5 core")
+        raise ValidationError("provenance does not bind the accepted public-safe v0.4.6 core")
     if observed != expected:
         raise ValidationError(f"core aggregate mismatch: {observed} != {expected}")
     return observed
@@ -348,7 +351,7 @@ def main() -> int:
                 "core_sha256": aggregate,
                 "internal_markdown_links_checked": internal_link_count,
                 "public_file_count": len(files),
-                "public_packaging_revision": "r2",
+                "public_packaging_revision": "r1",
                 "sanitized_file_count": 1,
                 "status": "passed",
             },
